@@ -19,7 +19,7 @@ I recommend using the Zarchiver file manager (Android)
 
 Android > data > org.fortheloss.sticknodespro > files
 
-3. Copy the Skin folder (included in the .zip) into the files folder
+3. Past the Skin folder (included in the .zip) into the files folder
 
 <img width="1080" height="2400" alt="ExemploDePasta" src="https://github.com/user-attachments/assets/79a94fce-4d79-4d28-a85b-8d85d6110e45" />
 
